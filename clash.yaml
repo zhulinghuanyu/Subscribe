@@ -58,6 +58,7 @@ proxies:
 - {name: 🇯🇵 日本 02, server: 160.21.74.16, port: 443, type: hysteria2, password: 2UnTMuGAxMDQ0UeZGXdVJsbH, auth: 2UnTMuGAxMDQ0UeZGXdVJsbH, skip-cert-verify: false, alpn: [h3]}
 - {name: 🇯🇵 日本 03, server: jp.yi-yi.xyz, port: 8443, type: vless, uuid: 36c06e11-028b-40a1-a91f-c8f38f03e829, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: g3T4dVyrbNixv7HvSMlh91cYBa5kEsZCEInB7Xc_AEY, short-id: 956d8072a694ff37}, servername: www.cloudflare.com, client-fingerprint: chrome, network: tcp, udp: true}
 - {name: 🇯🇵 日本 04, server: 154.36.158.197, port: 8388, type: ss, cipher: aes-256-gcm, password: BeaUf9c0AEWH40Pu}
+- {name: 🇸🇬 新加坡 01, server: 96.9.212.155, port: 443, type: vless, uuid: e8bc7c8c-835c-485c-844d-d6cec6d2d3b0, tls: true, packet-encoding: xudp, flow: xtls-rprx-vision, reality-opts: {public-key: 2oBpjESCS0Np7XA3MbuPIsImBCZi-Cx3dO1zmuU-vkc, short-id: cf2d7ad45f0bca98}, servername: www.microsoft.com, client-fingerprint: chrome, network: tcp, udp: true}
 - {name: 🇺🇸 美国 01, server: 174.136.207.62, port: 8880, type: vmess, uuid: ca99c752-b395-4198-a5d8-2f277f69460b, alterId: 0, cipher: auto, tls: false, servername: www.bing.com, network: ws, ws-opts: {path: ca99c752-b395-4198-a5d8-2f277f69460b-vm, headers: {Host: www.bing.com}}, udp: true}
 - {name: 🇺🇸 美国 02, server: 176.122.142.220, port: 8444, type: hysteria2, password: AJ02ZEa6nTedX4HpVsdk, auth: AJ02ZEa6nTedX4HpVsdk, sni: www.lovelive-anime.jp, up: 100 Mbps, down: 800 Mbps, skip-cert-verify: true}
 - {name: 🇺🇸 美国 03, server: 67.216.218.54, port: 443, type: vless, uuid: 2e16571a-9285-4d9a-af71-1d0ec69cf0e1, tls: true, packet-encoding: none, flow: xtls-rprx-vision, reality-opts: {public-key: XzzXkUSriypVW2uJqErAsFyKqDpx3iPk2RnJ_AfaHmc, short-id: e657110f8183}, servername: www.amazon.com, client-fingerprint: chrome, network: tcp, udp: true}
@@ -90,6 +91,7 @@ proxy-groups:
   - 🇯🇵 日本 02
   - 🇯🇵 日本 03
   - 🇯🇵 日本 04
+  - 🇸🇬 新加坡 01
   - 🇺🇸 美国 01
   - 🇺🇸 美国 02
   - 🇺🇸 美国 03
@@ -120,6 +122,7 @@ proxy-groups:
   - 🇯🇵 日本 02
   - 🇯🇵 日本 03
   - 🇯🇵 日本 04
+  - 🇸🇬 新加坡 01
   - 🇺🇸 美国 01
   - 🇺🇸 美国 02
   - 🇺🇸 美国 03

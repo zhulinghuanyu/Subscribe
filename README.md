@@ -15,9 +15,9 @@ https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/links.txt
 ---
 更新时间:
 ```text
-2027-01-02 08:30:51 (UTC+8)
+2027-01-02 14:57:23 (UTC+8)
 ```
 当前状态:
 ```text
-https://yfamilys.com/subscribe/nO0ytMTwvx8XidyqZHcY-CHG2wAWJdG1
+https://yfamilys.com/subscribe/EJfJaWn7XcFXn2dq7LTXt0IGWANNiFmg
 ```
